@@ -13,18 +13,18 @@
     "format:check": "prettier --check ."
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "happy-dom": "^21.0.4",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.3.0",
-    "vite-plugin-html-inject": "^1.1.2",
-    "vitest": "^5.0.2"
+    "vite": "^8.4.1",
+    "vite-plugin-html-inject": "^1.2.0",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "@fontsource-variable/hanken-grotesk": "^5.3.0",
-    "alpinejs": "^3.17.5",
+    "alpinejs": "^3.17.6",
     "pocketbase": "^0.28.1",
     "sortablejs": "^1.15.7"
   }
