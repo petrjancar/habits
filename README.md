@@ -28,6 +28,8 @@ How streaks are counted and the backup format are in [docs/how-it-works.md](docs
 
 What is stored and logged is in [docs/privacy.md](docs/privacy.md).
 
+Ideas for features to come are in [docs/roadmap.md](docs/roadmap.md).
+
 ## Deploy
 
 You need Docker with Compose. For anything beyond your own network, and to install the app on a phone as a PWA, you also want HTTPS (see below).
